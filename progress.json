@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T06:39:03.672Z",
+  "generated_at": "2026-12-04T06:40:12.434Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -328,9 +328,9 @@
       "url": "https://www.deep-ml.com/problems/195",
       "path": "problems/0195-matrix-determinant-trace",
       "first_solved_at": "2026-12-04T06:39:02.692Z",
-      "last_pushed_at": "2026-12-04T06:39:02.692Z",
+      "last_pushed_at": "2026-12-04T06:40:11.155Z",
       "language": "python",
-      "lines": 38
+      "lines": 35
     }
   }
 }
